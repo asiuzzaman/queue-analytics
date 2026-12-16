@@ -1,0 +1,9 @@
+ultralytics>=8.3.0      # YOLO detection + ByteTrack/BoT-SORT tracking (pulls in torch, opencv)
+lap>=0.5.12             # linear assignment (Hungarian matching) used by ByteTrack
+opencv-python>=4.8
+numpy>=1.24
+fastapi>=0.110          # optional: stats API for a dashboard
+uvicorn>=0.29
+onnx>=1.15              # optional: export + benchmark
+onnxruntime>=1.17
+pytest>=8.0
